@@ -4,7 +4,7 @@ from expenseclass import Expense
 def main():
     print("Expense Tracker Start Hone de....✅")
     expense_file_path="expense_file.csv"
-    budget=100
+    budget=1000
     expense_class=get_details()
     save_details(expense_class,expense_file_path)
     summ_details(expense_file_path,budget)
@@ -66,4 +66,5 @@ def days_left_in_month():
     return days_left
 
 if __name__=="__main__":
+
     main()
